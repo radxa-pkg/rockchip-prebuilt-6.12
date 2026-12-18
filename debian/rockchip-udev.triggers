@@ -1,0 +1,2 @@
+# Reapply the group membership when gdm3 is installed after rockchip-udev.
+interest-noawait /usr/sbin/gdm3

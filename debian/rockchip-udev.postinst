@@ -1,0 +1,12 @@
+#!/bin/sh
+set -e
+
+case "$1" in
+    configure|triggered)
+        if getent passwd Debian-gdm >/dev/null; then
+            systemd-sysusers --inline 'm Debian-gdm video'
+        fi
+        ;;
+esac
+
+#DEBHELPER#
