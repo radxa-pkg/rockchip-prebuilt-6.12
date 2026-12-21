@@ -1,6 +1,8 @@
 {
   "*": {
     "Releases": [
+      "rk3572-trixie",
+      "rk3572-trixie-test",
       "rk3576-trixie",
       "rk3576-trixie-test",
       "rk3582-trixie",
@@ -21,6 +23,8 @@
   },
   "camera_engine_rkaiq_rk3572_arm64.deb": {
     "Releases": [
+      "rk3572-trixie",
+      "rk3572-trixie-test"
     ]
   },
   "camera_engine_rkaiq_rk3576_arm64.deb": {
