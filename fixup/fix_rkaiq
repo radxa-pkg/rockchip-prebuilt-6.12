@@ -26,7 +26,8 @@ fixup_callback() {
 
     soc="$(sed -E "s/.*(rk[0-9]+).*/\1/" <<< "$file_name")"
     package_name="$(grep "Package:" control | cut -d' ' -f2)"
-    sed -i -E "s/^(Version: .*)$/\1-$soc/" control
+    # Remove blank lines from the vendor's control file before appending fields.
+    sed -i -E -e '/^[[:space:]]*$/d' -e "s/^(Version: .*)$/\1-$soc/" control
     version="$(grep "^Version:" control | cut -d ' ' -f2)"
     cat <<EOF >> control
 Provides: $package_name-$soc (= $version)
