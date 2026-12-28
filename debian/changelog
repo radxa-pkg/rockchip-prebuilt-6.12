@@ -1,3 +1,14 @@
+rockchip-prebuilt (6.12.1.1-5) noble; urgency=medium
+
+  [ Xinming Chen ]
+  * feat: add RK3572 Trixie release targets
+  * fix: keep RKAIQ control fields in a single stanza
+
+  [ Chongbiao Chen ]
+  * fix: support zstd-compressed Wayland Chromium packages
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Mon, 28 Dec 2026 07:01:34 +0000
+
 rockchip-prebuilt (6.12.1.1-4) noble; urgency=medium
 
   [ Ken ]
