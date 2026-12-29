@@ -1,4 +1,27 @@
+# Devenv
+/.devenv*
+/devenv.local.nix
+
+# direnv
+/.direnv
+
+# pre-commit
+/.pre-commit-config.yaml
+
+# Local VS Code configuration
 /.vscode*
-SOURCE
-/src
-/pkg.conf
+
+# Kernel build artifacts
+/*.deb
+/*.buildinfo
+/*.changes
+/.pc
+
+# Output folder
+/out
+
+# Logs
+/*.log
+
+# omo
+/.omo
