@@ -1,3 +1,10 @@
+rockchip-prebuilt (6.12.1.1-6) noble; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * fix: update .gitignore
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Tue, 29 Dec 2026 13:28:41 +0000
+
 rockchip-prebuilt (6.12.1.1-5) noble; urgency=medium
 
   [ Xinming Chen ]
